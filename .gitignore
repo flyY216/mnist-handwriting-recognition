@@ -1,0 +1,53 @@
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# 虚拟环境
+mnist_env/
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE配置（VSCode和PyCharm都包含）
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# 数据集（数据文件太大，不上传）
+data/
+*.zip
+*.gz
+*.tar
+*.rar
+
+# 测试图片（自己的测试图片不用上传）
+digits/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# 日志文件
+*.log
+*.out
+*.err
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
