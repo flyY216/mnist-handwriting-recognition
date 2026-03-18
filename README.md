@@ -10,19 +10,21 @@
 
 ## 文件说明
 
-├── src/                    # 源代码文件夹
-│   ├── models/             # 保存训练好的模型
-│   │   └── lenet-mnist.pkl # 训练好的模型（准确率99.1%）
-│   ├── digits/             # 放测试图片的文件夹
-│   ├── train.py            # 训练模型
-│   ├── predict.py          # 预测数字
-│   ├── model.py            # LeNet-5神经网络模型
-│   ├── preprocess.py       # 图片预处理（自动判断黑白背景）
-│   └── inspect_data.py     # 查看和分析MNIST数据集
-├── data/                   # MNIST数据集（自动下载，已git忽略）
-├── README.md               # 项目说明文档
-├── requirements.txt        # Python依赖包
-└── .gitignore              # Git忽略文件配置
+```
+├── src/ # 源代码文件夹
+│ ├── models/ # 保存训练好的模型
+│ │ └── lenet-mnist.pkl # 训练好的模型（准确率99.1%）
+│ ├── digits/ # 放测试图片的文件夹
+│ ├── train.py # 训练模型
+│ ├── predict.py # 预测数字
+│ ├── model.py # LeNet-5神经网络模型
+│ ├── preprocess.py # 图片预处理（自动判断黑白背景）
+│ └── inspect_data.py # 查看和分析MNIST数据集
+├── data/ # MNIST数据集（自动下载，已git忽略）
+├── README.md # 项目说明文档
+├── requirements.txt # Python依赖包
+└── .gitignore # Git忽略文件配置
+```
 
 ## 环境要求
 
